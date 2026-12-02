@@ -21,5 +21,20 @@ export default defineConfig({
         ],
       },
     },
+    {
+      provider: fontProviders.local(),
+      name: "Zodiak",
+      cssVariable: "--font-zodiak",
+      fallbacks: ["serif"],
+      options: {
+        variants: [
+          {
+            src: ["public/fonts/Zodiak-Variable.woff2"],
+            weight: "100 900",
+            style: "normal",
+          },
+        ],
+      },
+    },
   ],
 });

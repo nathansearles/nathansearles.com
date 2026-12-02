@@ -43,6 +43,7 @@ const canonicalURL = new URL(
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
     <Font cssVariable="--font-allo" preload />
+    <Font cssVariable="--font-zodiak" preload />
   </head>
   <body>
     <slot />
@@ -53,6 +54,7 @@ const canonicalURL = new URL(
 <style is:global>
   :root {
     --font-body: var(--font-allo);
+    --font-heading: var(--font-zodiak);
     --font-size-sm: 1rem;
     /* Clamp(min: 360px, max: 1440px) used for all calculations */
     /*16px to 19px */
@@ -195,18 +197,20 @@ const canonicalURL = new URL(
   }
 
   h1 {
+    font-family: var(--font-heading);
     color: var(--color-text);
     font-size: var(--font-size-2xl);
     line-height: 1.08;
-    letter-spacing: 0em;
-    font-weight: 550;
+    letter-spacing: -0.01em;
+    font-weight: 500;
   }
 
   h2 {
+    font-family: var(--font-heading);
     color: var(--color-text);
     font-size: var(--font-size-xl);
     line-height: 1.1;
-    letter-spacing: 0.0125em;
+    letter-spacing: -0.005em;
     font-weight: 550;
   }
 
