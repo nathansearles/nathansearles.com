@@ -19,11 +19,15 @@ const { title, description } = Astro.props;
     flex-direction: column;
     justify-content: space-between;
     gap: clamp(1.125rem, 0.7826rem + 1.5217vw, 2rem);
-    padding: clamp(1.125rem, 0.7826rem + 1.5217vw, 2rem);
+    padding: clamp(1.5rem, 1.3333rem + 0.7407vw, 2rem);
     background-color: var(--color-on-surface);
     box-shadow: var(--border-on-surface);
     border-radius: 0.5rem;
-    aspect-ratio: 1.25;
+    aspect-ratio: 1.77;
+
+    @media (min-width: 640px) {
+      aspect-ratio: 1;
+    }
   }
 
   h3 {
