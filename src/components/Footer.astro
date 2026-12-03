@@ -1,3 +1,9 @@
+---
+import IconGitHub from "../../public/icons/github-logo.svg";
+import IconLinkedIn from "../../public/icons/linkedin-logo.svg";
+import IconCodeSandbox from "../../public/icons/codesandbox-logo.svg";
+---
+
 <footer aria-label="Site footer" class="section">
   <div class="section-wrapper">
     <nav>
@@ -9,6 +15,7 @@
             rel="noopener noreferrer"
             aria-label="Open GitHub in a new tab"
           >
+            <IconGitHub class="icon" aria-hidden="true" />
             GitHub
           </a>
         </li>
@@ -19,6 +26,7 @@
             rel="noopener noreferrer"
             aria-label="Open CodeSandbox in a new tab"
           >
+            <IconCodeSandbox class="icon" aria-hidden="true" />
             CodeSandbox
           </a>
         </li>
@@ -29,6 +37,7 @@
             rel="noopener noreferrer"
             aria-label="Open LinkedIn in a new tab"
           >
+            <IconLinkedIn class="icon" aria-hidden="true" />
             LinkedIn
           </a>
         </li>
@@ -56,18 +65,21 @@
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: 1rem;
   }
 
   ul li {
-    color: var(--color-text-secondary);
+    color: var(--color-text-muted);
     font-size: var(--font-size-sm);
     line-height: 1;
   }
 
   a:link,
   a:visited {
-    color: var(--color-text-secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.1875rem;
+    color: var(--color-text-muted);
     transition: color 150ms var(--ease-in-out-quad);
     text-decoration: none;
     text-decoration-thickness: 1px;
@@ -79,6 +91,15 @@
   a:hover,
   a:focus-visible {
     color: var(--color-text-accent);
-    text-decoration: underline;
+    text-decoration: none;
+  }
+
+  .icon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1em;
+    height: 1em;
   }
 </style>
