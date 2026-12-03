@@ -1,3 +1,7 @@
+---
+import IconArrowLineUpRight from "./public/icons/arrow-line-up-right.svg";
+---
+
 <section id="background" class="section">
   <div class="section-wrapper">
     <h2>Background</h2>
@@ -18,6 +22,7 @@
             aria-label="Open Magnettic in a new tab"
           >
             Magnettic
+            <IconArrowLineUpRight class="icon" aria-hidden="true" />
           </a>
           .
         </p>
@@ -118,5 +123,33 @@
     .col-span-8 {
       grid-column: span 8 / span 8;
     }
+  }
+
+  a:link,
+  a:visited {
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-text);
+    transition: color 150ms var(--ease-in-out-quad);
+    text-decoration: none;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    text-decoration-color: currentColor;
+    transition: color 150ms var(--ease-in-out-quad);
+  }
+
+  a:hover,
+  a:focus-visible {
+    color: var(--color-text-accent);
+    text-decoration: none;
+  }
+
+  .icon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1em;
+    height: 1em;
   }
 </style>
