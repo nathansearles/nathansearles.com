@@ -14,7 +14,7 @@ export default defineConfig({
       options: {
         variants: [
           {
-            src: ["public/fonts/AlloVariable.woff2"],
+            src: ["public/fonts/AlloVariableCustom.woff2"],
             weight: "100 900",
             style: "normal",
           },
