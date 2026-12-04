@@ -73,18 +73,18 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 16px;
-    height: 16px;
+    width: 1em;
+    height: 1em;
     margin-inline-end: 0.1875rem;
-    transform: translateY(2px);
+    transform: translateY(0.15em);
   }
 
   .icon {
-    --icon-animation-duration: 0.3s;
-    --icon-scale-min: 0.25;
+    --icon-animation-duration: 0.25s;
+    --icon-scale-min: 0.65;
     --icon-scale-max: 1;
-    --icon-blur: 3px;
-    --icon-ease: cubic-bezier(0.785, 0.135, 0.15, 0.86);
+    --icon-blur: 2px;
+    --icon-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
     width: 100%;
     height: 100%;
     display: block;
@@ -142,7 +142,7 @@
       resetTimer = window.setTimeout(() => {
         button?.setAttribute("data-state", "copy");
         if (status) status.textContent = "";
-      }, 2000);
+      }, 2500);
     });
   }
 </script>
